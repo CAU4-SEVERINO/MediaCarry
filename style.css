@@ -1,0 +1,156 @@
+:root {
+    /* Tema Claro (Padrão) */
+    --bg-color: #f0f2f5;
+    --text-color: #1c1e21;
+    --nav-bg: #ffffff;
+    --accent-color: #007bff;
+    --shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.dark-mode {
+    --bg-color: #18191a;
+    --text-color: #e4e6eb;
+    --nav-bg: #242526;
+    --accent-color: #4dabf7;
+    --shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* Fonte moderna */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.4s, color 0.4s;
+}
+
+/* --- Barra de Navegação --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    background-color: var(--nav-bg);
+    box-shadow: var(--shadow);
+    transition: background-color 0.4s; 
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 10px 15px;
+    margin-left: 5px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-item:hover {
+    background-color: rgba(var(--accent-color), 0.1);
+    color: var(--accent-color);
+}
+
+/* Por padrão, ocultamos os textos (Desktop) e os ícones (Mobile) */
+.item-desktop {
+    display: none;
+}
+.item-mobile {
+    display: none;
+}
+
+
+/* Ícone de Dark/Light Mode */
+.theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    margin-left: 15px;
+    font-size: 1.2em;
+    color: var(--text-color);
+    transition: color 0.3s;
+}
+
+/* --- Corpo do Conteúdo --- */
+.content-body {
+    padding: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.content-area {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Imagem Responsiva */
+.responsive-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto Responsivo */
+.responsive-text {
+    font-size: 1.1em;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* ========================================================= */
+/* MEDIA QUERIES PARA VISIBILIDADE DO MENU */
+/* ========================================================= */
+
+/* 1. TABLET/MOBILE (Max width: 768px) */
+@media (max-width: 768px) {
+    
+    .navbar {
+        padding: 10px 15px;
+    }
+    
+    .logo {
+        font-size: 1.4em;
+    }
+    
+    /* Mostra apenas os ícones */
+    .item-mobile {
+        display: block !important; 
+        font-size: 1.3em;
+        margin-left: 0;
+        padding: 10px 8px;
+    }
+    
+    .responsive-text {
+        text-align: left; /* Mudança visual clara para mobile */
+    }
+}
+
+/* 2. DESKTOP (Min width: 769px) */
+@media (min-width: 769px) {
+    
+    /* Mostra os textos completos */
+    .item-desktop {
+        display: block !important;
+    }
+
+    .menu-item {
+        margin-left: 10px;
+    }
+}

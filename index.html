@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Responsivo Elegante</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MeuSistema</div>
+        <nav class="menu">
+            <a href="#login" class="menu-item item-desktop">Login</a>
+            <a href="#pesquisa" class="menu-item item-desktop">Pesquisa</a>
+
+            <a href="#login" class="menu-item item-mobile"><i class="fas fa-user"></i></a>
+            <a href="#pesquisa" class="menu-item item-mobile"><i class="fas fa-search"></i></a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle">
+            <i class="fas fa-sun" id="theme-icon"></i>
+        </button>
+    </header>
+
+    <main class="content-body">
+        <h1>Interface Adaptativa</h1>
+        
+        <div class="content-area">
+            <img src="imagens/back-pc.jpg" alt="Imagem de Exemplo" class="responsive-image">
+            
+            <p class="responsive-text">
+                Este conteúdo foi estilizado para oferecer uma experiência visual agradável. Observe a navegação superior: ela exibe as palavras "Login" e "Pesquisa" em telas de computador, mas automaticamente se transforma em ícones de usuário e lupa em smartphones.
+            </p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
